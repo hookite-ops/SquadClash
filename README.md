@@ -1,5 +1,9 @@
 # SQUAD CLASH (스쿼드 클래시)
 
+## ▶ [게임 하러 가기](https://squadclash-394173969859.asia-northeast3.run.app)
+
+https://squadclash-394173969859.asia-northeast3.run.app
+
 모바일 브라우저에서 바로 하는 멀티플레이 FPS — 폭탄전 · 팀 데스매치 · 생존전.
 Node.js(ws) 서버 한 개와 Three.js 화면으로 이루어져 있고, Google Cloud Run 에 올려서 씁니다.
 
